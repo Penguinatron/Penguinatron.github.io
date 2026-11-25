@@ -21,7 +21,7 @@ def intVersion(b):
 
 print("defining pre-written sections")
 #notes = """This site is new- feel free to report any obvious errors via the contact links below"""
-notes=''
+notes="No updates until December 4th at the earliest- I'm currently away from the workshop"
 
 openingSection = """<!doctype html>
 <html lang="en-GB">
